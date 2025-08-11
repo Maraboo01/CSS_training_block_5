@@ -1,0 +1,116 @@
+*{
+    box-sizing: border-box;
+}
+
+.cat-1{
+    width: 100%;
+    height: 800px;
+    background-image:url("cat.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.cat-2{
+    margin: 100px auto;
+    width: 80%;
+    height: 500px;
+    background-size:contain;
+    background-color: grey;
+    background-image:url("cat.jpg");
+    background-position: 50%;
+    background-repeat: no-repeat;
+}
+.cat-3{
+    margin: 100px auto;
+    width: 60%;
+    height: 500px;
+    background-image:url("cat.jpg");
+    background-repeat:round;
+    background-position: 0% 0%;
+}
+.cat-4{
+    margin: 100px auto;
+    width: 100%;
+    height: 500px;
+    background-image:url("cat.jpg");
+    background-size: cover;
+    background-position: 50% 50%;
+    background-attachment:fixed;
+   
+}
+.cat-5{
+    margin: 100px auto;
+    width: 80%;
+    background-color: grey;
+    height: 350px;
+    background-image:url("cat.jpg");
+    background-position: 80% 50%;
+    background-repeat: no-repeat;
+    background-size:20% auto;
+   
+}
+.cat-6{
+    margin: 100px auto;
+    width: 80%;
+    background-color: grey;
+    height: 300px;
+    background-image:url("cat.jpg");
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size:50% auto;
+    background-attachment: fixed;
+   
+}
+.grad-1{
+    margin: 100px auto;
+    width: 80%;
+    height: 350px;
+    background: linear-gradient(rgb(156, 18, 18),rgb(85, 151, 23),rgb(24, 24, 83));
+   
+}
+.grad-2{
+    margin: 100px auto;
+    width: 25%;
+    height: 350px;
+    background: linear-gradient(90deg,blue 33%,white 33%,white 66%, red 66%);
+   
+}
+.grad-3{
+    margin: 100px auto;
+    width: 80%;
+    height: 350px;
+    background: linear-gradient(50deg,blue 50%,white 70%, red 100%);
+   
+}
+.grad-4{
+    margin: 100px auto;
+    width: 80%;
+    height: 350px;
+    background: radial-gradient(white 20px,30%,black);
+   
+}
+
+.grad-5{
+    margin: 100px auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    background: radial-gradient(at 30% 30%,rgb(255, 2, 255),rgba(128, 5, 128, 0.842),rgb(85, 3, 85));
+   
+}
+.grad-6 h1{
+    background: linear-gradient(green, blue);
+    background-clip: text;
+    color: transparent;
+    font-size: 200px;
+    text-align: center;
+    line-height: 250px;
+}
+
+.grad-6{
+    margin: 100px auto;
+    width: 80%;
+    height: 350px;
+}
